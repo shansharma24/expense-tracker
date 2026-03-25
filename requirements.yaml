@@ -1,0 +1,21 @@
+packages:
+  "framer-motion": "For page transitions and micro-animations"
+  "recharts": "For animated financial charts and trends"
+  "date-fns": "For formatting dates in the dashboard"
+  "react-hook-form": "For expense and budget forms"
+  "@hookform/resolvers": "For Zod validation integration"
+  "zod": "For form schema validation"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes safely"
+
+images:
+  - path: "artifacts/expense-tracker/public/images/hero-mesh.png"
+    description: "A dark premium 3D abstract gradient mesh background in deep blues and vibrant purples with subtle glassmorphism elements."
+    aspect_ratio: "16:9"
+  - path: "artifacts/expense-tracker/public/images/ai-avatar.png"
+    description: "A friendly, sleek, minimalist robotic AI assistant avatar glowing with blue and purple neon lines, dark background."
+    aspect_ratio: "1:1"
+
+notes:
+  - Application uses dark mode by default via 'dark' class on HTML element.
+  - Relying on generated @workspace/api-client-react hooks for all data fetching.
